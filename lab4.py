@@ -1,3 +1,5 @@
+# Лабораторная работа №4 - Управление чеками
+# Версия 2.0
 import os
 import csv
 from datetime import datetime
